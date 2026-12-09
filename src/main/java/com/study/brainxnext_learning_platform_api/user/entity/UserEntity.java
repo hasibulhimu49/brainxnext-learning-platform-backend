@@ -1,4 +1,4 @@
-package com.study.brainxnext_learning_platform_api.entity;
+package com.study.brainxnext_learning_platform_api.user.entity;
 
 import jakarta.persistence.Entity;
 
